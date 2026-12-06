@@ -118,7 +118,7 @@ python train_xgboost_rul.py
 
 ### Step 3: Run Live Telemetry & RUL Prediction
 ```bash
-python live_predict.py
+python xgboost_live_prediction.py
 ```
 - Loads `xgboost_motor_model.pkl` and streams live sensor readings for `motor_production_01` every **1 second** to InfluxDB under the `motor_live_predictions` measurement.
 - **Simulation behavior:**
