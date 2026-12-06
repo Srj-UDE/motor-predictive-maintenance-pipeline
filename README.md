@@ -54,8 +54,8 @@ An end-to-end predictive maintenance pipeline that simulates industrial motor de
 
 ### 2. Clone Repo & Install Python Dependencies
 ```bash
-git clone <your-repo-url>
-cd <your-project-folder>
+git clone https://github.com/Srj-UDE/motor-predictive-maintenance-pipeline.git
+cd motor-predictive-maintenance-pipeline
 
 # Create and activate a virtual environment
 python -m venv .venv
