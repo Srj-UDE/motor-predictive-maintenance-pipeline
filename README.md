@@ -69,7 +69,7 @@ pip install -r requirements.txt
 ```
 
 ### 3. Configure Environment Variables
-Create a `.env` file in the project root (do **not** commit this file to GitHub):
+Create a `.env` file in the project root:
 
 ```env
 URL=http://localhost:8086
