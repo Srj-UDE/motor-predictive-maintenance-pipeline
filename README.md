@@ -86,7 +86,7 @@ Run the scripts in the following order:
 
 ### Step 1: Generate Historical Training Data
 ```bash
-python generate_data.py
+python generate_training_data.py
 ```
 - Simulates 3 historical motor lifecycles at 10-minute intervals (**8,100 total data points**):
   - `motor_001_hist`: 400 hours (2,400 points)
