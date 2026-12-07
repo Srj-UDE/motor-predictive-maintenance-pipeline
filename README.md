@@ -155,7 +155,9 @@ python xgboost_live_prediction.py
 > **Note:** If you used a different InfluxDB bucket name than `motor_live_stream`, edit each panel's Flux query to replace `from(bucket: "motor_live_stream")` with your bucket name.
 
 #### Grafana Dashboard Visuals
-https://github.com/user-attachments/assets/8fa12d30-8c73-4d8a-af8c-78e905477352
+
+https://github.com/user-attachments/assets/4ce6a020-e50d-4ad5-b972-2892186c40c2
+
 <img width="926" height="194" alt="Screenshot 2026-12-06 214539" src="https://github.com/user-attachments/assets/81926636-5d36-4e0b-9bbc-9b785b5fc3d6" />
 <img width="926" height="166" alt="Screenshot 2026-12-06 214605" src="https://github.com/user-attachments/assets/f332b508-1e6b-4bf5-a358-b9221b29bdef" />
 <img width="887" height="337" alt="Screenshot 2026-12-06 214733" src="https://github.com/user-attachments/assets/98e2bde7-d7c8-49bd-abb8-cc25dfc3e7ed" />
