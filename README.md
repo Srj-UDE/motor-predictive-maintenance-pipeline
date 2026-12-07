@@ -131,6 +131,8 @@ python xgboost_live_prediction.py
 
 ## Grafana Visualization & Alerting
 
+<img width="400" height="225" alt="motor_prediction" src="https://github.com/user-attachments/assets/3adf0ec7-df18-4452-944e-723651dc5552" />
+
 ### 1. Connect Grafana to InfluxDB
 1. Start your local Grafana server (default: `http://localhost:3000`).
 2. Go to **Connections → Data sources → Add data source → InfluxDB**.
